@@ -1,0 +1,11 @@
+from flask import Flask, render_template
+
+app = Flask(__name__)
+
+@app.route("/")
+def index():
+    img = "/static/resource_usage.png"
+    return render_template("index.html", img_path=img)
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)

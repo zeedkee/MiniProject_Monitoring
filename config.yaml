@@ -1,0 +1,12 @@
+poll_interval_seconds: 60
+services:
+  - nginx
+  - mysql
+  - ssh
+thresholds:
+  cpu_percent: 85
+  ram_percent: 90
+  disk_percent: 90
+disk_cleanup_paths:
+  - /tmp
+  - /var/tmp
